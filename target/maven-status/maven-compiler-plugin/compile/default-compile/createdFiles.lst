@@ -1,0 +1,6 @@
+com\example\memberexport\model\Member.class
+com\example\memberexport\batch\MemberExportJobConfig.class
+com\example\memberexport\scheduler\MemberExportScheduler.class
+com\example\memberexport\config\ExportProperties.class
+com\example\memberexport\batch\MemberExportJobConfig$1.class
+com\example\memberexport\MemberExportApplication.class
